@@ -3,3 +3,6 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# Locally generated SEBI circular catalog
+/data/sebi_catalog.sqlite*

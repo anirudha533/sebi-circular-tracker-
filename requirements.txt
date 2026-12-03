@@ -1,0 +1,6 @@
+groq
+pypdf
+python-dotenv
+streamlit>=1.50,<2
+
+httpx
