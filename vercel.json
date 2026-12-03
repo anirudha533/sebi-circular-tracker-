@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p public/assets && cp landing/index.html public/index.html && cp assets/overview.css assets/*.jpg public/assets/",
+  "outputDirectory": "public"
+}
