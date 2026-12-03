@@ -256,6 +256,7 @@ def main():
             <a class="civic-skip" href="#ask-about-a-circular">Skip to circular search</a>
             <a class="civic-skip" href="#evaluation-results">View evaluation results</a>
             <a class="civic-skip" href="#how-it-works">How the AI works</a>
+            <a class="civic-skip" href="./Project_Overview" target="_self">Project overview</a>
           </div>
           <nav aria-label="Official SEBI verification and investor resources">
             <p><strong>Official SEBI Check</strong></p>

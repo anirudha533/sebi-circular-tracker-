@@ -14,6 +14,8 @@ python3 -m venv .venv
 
 Open the local URL printed by Streamlit and select **Try the demo**. It shows the verified reduction in minimum application size from ₹10,000 to ₹1,000 using page 3 of the bundled 2023 circular and page 1 of the 2025 amendment. The demo reads these PDFs locally and works without API keys. [2023 circular, page 3](https://www.sebi.gov.in/sebi_data/attachdocs/jan-2024/1704109290226.pdf#page=3) · [2025 amendment, page 1](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1742385740329.pdf#page=1)
 
+Select **Project overview** for the landing page with the AI pipeline, model and API details, and evaluation summary. The stock exchange photos are credited with their Creative Commons licenses in the page footer.
+
 For live questions, copy the example settings file.
 
 ```sh
